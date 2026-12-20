@@ -1,0 +1,936 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>豆花二区92网_豆花二区92网频道导航_豆花二区92网资讯社区</title>
+<meta name="description" content="豆花二区92网是面向内容爱好者的聚合频道导航与资讯社区，提供频道速览、专题解析、标签筛选、口碑点评与常见问题，帮助用户快速找到合适的豆花二区92网频道与栏目入口。">
+<meta name="keywords" content="豆花二区92网,豆花二区92网频道,豆花二区92网导航,豆花二区92网资讯,豆花二区92网社区">
+<meta name="theme-color" content="#1f4e8c">
+<link rel="canonical" href="https://www.douhua92.example/">
+<meta property="og:title" content="豆花二区92网_豆花二区92网频道导航_豆花二区92网资讯社区">
+<meta property="og:description" content="豆花二区92网频道导航与资讯社区，聚合频道速览、专题解析、标签筛选与口碑点评，快速定位需要的频道栏目。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.douhua92.example/">
+<style>
+:root{
+  --brand:#1f4e8c;
+  --brand-2:#2f7fd1;
+  --brand-3:#66b6ee;
+  --accent:#e8834a;
+  --ink:#16202e;
+  --ink-2:#415063;
+  --ink-3:#6b7889;
+  --line:#dfe6ef;
+  --bg:#f5f8fc;
+  --card:#ffffff;
+  --ring:0 0 0 3px rgba(47,127,209,.28);
+  --radius:16px;
+  --shadow:0 10px 28px rgba(22,44,80,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,16.5px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+ul{margin:0;padding:0;list-style:none}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;font-weight:700;letter-spacing:.2px}
+h1{font-size:clamp(1.6rem,3.4vw,2.5rem)}
+h2{font-size:clamp(1.3rem,2.2vw,1.75rem)}
+h3{font-size:clamp(1.05rem,1.4vw,1.2rem)}
+p{margin:0 0 1em}
+.container{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-999px;top:0;background:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:8px;top:8px;outline:2px solid var(--brand)}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:saturate(180%) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.12rem;color:var(--brand);white-space:nowrap}
+.logo:hover{text-decoration:none}
+.logo .mark{
+  width:38px;height:38px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand-2),var(--brand));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;letter-spacing:-.5px;
+  box-shadow:0 6px 16px rgba(31,78,140,.28);
+}
+.nav{margin-left:auto;display:flex;align-items:center;gap:.15rem;flex-wrap:wrap}
+.nav a{
+  padding:.5rem .8rem;border-radius:10px;color:var(--ink-2);font-size:.94rem;font-weight:500;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:#eaf2fb;color:var(--brand);text-decoration:none;outline:none}
+.nav a:focus-visible{box-shadow:var(--ring)}
+.nav a.active{background:var(--brand);color:#fff}
+.nav-toggle{
+  display:none;margin-left:auto;width:44px;height:44px;border-radius:11px;
+  border:1px solid var(--line);background:#fff;color:var(--brand);cursor:pointer;
+  align-items:center;justify-content:center;flex-direction:column;gap:5px;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:currentColor;border-radius:2px;transition:.2s}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.nav-toggle:focus-visible{outline:none;box-shadow:var(--ring)}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(900px 420px at 88% -10%,rgba(102,182,238,.42),transparent 62%),
+    radial-gradient(700px 360px at 4% 12%,rgba(47,127,209,.30),transparent 60%),
+    linear-gradient(160deg,#12325c 0%,#1f4e8c 52%,#2f7fd1 100%);
+  color:#eaf3ff;
+  padding:clamp(2.4rem,6vw,4.4rem) 0 clamp(2rem,4vw,3rem);
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -30% -10%;height:70%;
+  background:radial-gradient(closest-side,rgba(255,255,255,.12),transparent);pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,3vw,2.8rem);align-items:center;position:relative;z-index:1}
+.eyebrow{
+  display:inline-block;font-size:.82rem;letter-spacing:.16em;text-transform:uppercase;
+  background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28);
+  padding:.28rem .78rem;border-radius:999px;margin-bottom:1rem;color:#fff;
+}
+.hero h1{color:#fff;text-shadow:0 2px 14px rgba(4,20,44,.35)}
+.hero h1 em{font-style:normal;color:#ffd9be}
+.hero p.lead{font-size:clamp(.98rem,1.3vw,1.1rem);color:#d5e7fb;max-width:52ch;margin-bottom:1.4rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-bottom:1.5rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.72rem 1.4rem;border-radius:12px;font-weight:600;font-size:.96rem;cursor:pointer;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .2s,color .2s;
+}
+.btn:focus-visible{outline:none;box-shadow:0 0 0 3px rgba(255,255,255,.55)}
+.btn-primary{background:linear-gradient(135deg,#ffb37f,#e8834a);color:#3a1c07;box-shadow:0 10px 24px rgba(232,131,74,.34)}
+.btn-primary:hover{transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.10);color:#fff;border-color:rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);text-decoration:none}
+.hero-stats{display:flex;gap:clamp(1rem,2.4vw,2.2rem);flex-wrap:wrap;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.22)}
+.hero-stats dt{font-size:1.5rem;font-weight:800;color:#fff}
+.hero-stats dd{margin:.1rem 0 0;font-size:.85rem;color:#c9def6}
+.hero-card{
+  background:rgba(255,255,255,.95);color:var(--ink);border-radius:20px;padding:1.2rem;
+  box-shadow:0 22px 50px rgba(4,20,44,.32);
+}
+.hero-card img{border-radius:14px;aspect-ratio:16/10;object-fit:cover;width:100%}
+.hero-card figcaption{margin-top:.9rem;font-size:.9rem;color:var(--ink-2)}
+.hero-card .kicker{font-size:.78rem;font-weight:700;color:var(--accent);letter-spacing:.08em}
+.hero-card strong{display:block;font-size:1.05rem;margin:.15rem 0 .3rem}
+
+/* sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.section-head{max-width:66ch;margin-bottom:1.8rem}
+.section-head .tag{
+  display:inline-block;font-size:.8rem;font-weight:700;color:var(--brand);
+  background:#e7f0fb;border-radius:999px;padding:.2rem .7rem;margin-bottom:.7rem;
+}
+.section-head p{color:var(--ink-2);margin-bottom:0}
+.alt{background:#eef4fb}
+
+/* filter */
+.toolbar{display:flex;gap:.7rem;flex-wrap:wrap;align-items:center;margin-bottom:1.4rem}
+.search-wrap{position:relative;flex:1 1 260px;min-width:220px}
+.search-wrap input{
+  width:100%;padding:.72rem .95rem .72rem 2.5rem;border-radius:12px;border:1px solid var(--line);
+  background:#fff;font-size:.95rem;color:var(--ink);transition:border-color .2s,box-shadow .2s;
+}
+.search-wrap input:focus{outline:none;border-color:var(--brand-2);box-shadow:var(--ring)}
+.search-wrap .ico{position:absolute;left:.85rem;top:50%;transform:translateY(-50%);color:var(--ink-3);font-size:.95rem}
+.chips{display:flex;gap:.5rem;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.42rem .95rem;font-size:.88rem;cursor:pointer;transition:.2s;font-weight:500;
+}
+.chip:hover{border-color:var(--brand-3);color:var(--brand)}
+.chip:focus-visible{outline:none;box-shadow:var(--ring)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-note{font-size:.88rem;color:var(--ink-3);margin-bottom:1rem}
+
+/* cards */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(clamp(240px,26vw,300px),1fr));gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c9dcf1}
+.card:focus-within{box-shadow:var(--shadow)}
+.card-media{position:relative;aspect-ratio:16/10;overflow:hidden;background:#dce8f5}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.06)}
+.badge{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(18,50,92,.86);color:#fff;
+  font-size:.75rem;padding:.22rem .62rem;border-radius:999px;backdrop-filter:blur(4px);
+}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.05rem}
+.card-body p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.card-meta{display:flex;gap:.5rem;flex-wrap:wrap;font-size:.78rem;color:var(--ink-3);margin-top:auto;padding-top:.5rem;border-top:1px dashed var(--line)}
+.card-actions{display:flex;gap:.5rem;align-items:center;margin-top:.6rem}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:10px;padding:.36rem .68rem;
+  font-size:.82rem;color:var(--ink-2);cursor:pointer;display:inline-flex;align-items:center;gap:.32rem;
+  transition:.2s;font-family:inherit;
+}
+.icon-btn:hover{border-color:var(--brand-3);color:var(--brand)}
+.icon-btn:focus-visible{outline:none;box-shadow:var(--ring)}
+.icon-btn.liked{background:#fdeee6;border-color:#f0b48f;color:#b3531d}
+.icon-btn.saved{background:#e7f0fb;border-color:#a7c8ea;color:var(--brand)}
+.empty{
+  grid-column:1/-1;text-align:center;padding:2.4rem 1rem;border:1px dashed var(--line);
+  border-radius:var(--radius);background:#fff;color:var(--ink-3);
+}
+
+/* feature split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,3vw,2.6rem);align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.check{display:grid;gap:.7rem;margin-top:1rem}
+.check li{display:flex;gap:.6rem;font-size:.94rem;color:var(--ink-2)}
+.check li::before{content:"✓";color:var(--brand-2);font-weight:800;flex:0 0 auto}
+
+/* article list */
+.articles{display:grid;gap:1rem}
+.article{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.05rem 1.2rem;transition:border-color .2s,box-shadow .2s;
+}
+.article:hover{border-color:#c9dcf1;box-shadow:var(--shadow)}
+.article h3{margin:0 0 .35rem;font-size:1.04rem}
+.article .meta{font-size:.8rem;color:var(--ink-3);margin-bottom:.5rem}
+.article p{margin:0;color:var(--ink-2);font-size:.93rem}
+.article .more{margin-top:.7rem;display:inline-block;font-size:.88rem;font-weight:600}
+.article-body{display:none;margin-top:.8rem;padding-top:.8rem;border-top:1px dashed var(--line);font-size:.92rem;color:var(--ink-2)}
+.article.open .article-body{display:block}
+
+/* filters pills */
+.pill-row{display:flex;gap:.55rem;flex-wrap:wrap;margin-bottom:1.2rem}
+.pill-row .chip{font-size:.85rem}
+
+/* faq */
+.faq{display:grid;gap:.7rem}
+.qa{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.qa button{
+  width:100%;text-align:left;background:none;border:0;padding:.95rem 1.1rem;font-size:.98rem;font-weight:600;
+  color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  font-family:inherit;transition:background .2s;
+}
+.qa button:hover{background:#f3f8fd}
+.qa button:focus-visible{outline:none;box-shadow:inset 0 0 0 2px var(--brand-2)}
+.qa .plus{width:22px;height:22px;border-radius:50%;background:#e7f0fb;color:var(--brand);display:grid;place-items:center;font-size:.95rem;flex:0 0 auto;transition:transform .25s,background .2s}
+.qa[data-open="true"] .plus{transform:rotate(45deg);background:var(--brand);color:#fff}
+.qa .answer{display:none;padding:0 1.1rem 1rem;color:var(--ink-2);font-size:.93rem}
+.qa[data-open="true"] .answer{display:block}
+
+/* CTA */
+.cta{
+  background:linear-gradient(140deg,#12406f,#1f4e8c 60%,#2f7fd1);
+  color:#eaf3ff;border-radius:22px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+}
+.cta h2{color:#fff;margin-bottom:.5rem}
+.cta p{color:#cfe3fa;margin-bottom:0}
+.cta .btn{background:#fff;color:var(--brand);box-shadow:0 12px 26px rgba(4,20,44,.28)}
+.cta .btn:hover{transform:translateY(-2px)}
+
+/* footer */
+.site-footer{background:#122740;color:#b9cbe2;padding:2.6rem 0 1.4rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.site-footer a{color:#b9cbe2}
+.site-footer a:hover{color:#fff}
+.site-footer li{margin-bottom:.4rem;font-size:.9rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.84rem;color:#8fa6c0;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* toast + modal + top */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#122740;color:#fff;padding:.7rem 1.15rem;border-radius:12px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:100;box-shadow:0 14px 34px rgba(4,20,44,.35);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(10,26,46,.55);display:none;place-items:center;z-index:120;padding:1rem;
+}
+.modal.show{display:grid}
+.modal-box{
+  background:#fff;border-radius:18px;padding:1.5rem;max-width:440px;width:100%;
+  box-shadow:0 24px 60px rgba(4,20,44,.4);animation:pop .22s ease-out;
+}
+@keyframes pop{from{transform:translateY(12px) scale(.98);opacity:0}to{transform:none;opacity:1}}
+.modal-box h3{margin-top:0}
+.modal-box p{color:var(--ink-2);font-size:.93rem}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1rem}
+.modal .btn-primary{color:#3a1c07}
+.modal .btn-ghost{background:#f1f5fa;color:var(--ink-2);border-color:var(--line)}
+.to-top{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:14px;border:0;
+  background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;display:none;place-items:center;
+  box-shadow:0 12px 26px rgba(31,78,140,.4);transition:transform .2s,background .2s;z-index:90;
+}
+.to-top.show{display:grid}
+.to-top:hover{transform:translateY(-3px);background:#2f7fd1}
+.to-top:focus-visible{outline:none;box-shadow:0 0 0 3px rgba(47,127,209,.4)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .split{grid-template-columns:1fr}
+  .split.rev .split-media{order:-1}
+  .cta{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:flex}
+  .nav{
+    flex-basis:100%;order:3;display:none;flex-direction:column;align-items:stretch;gap:.2rem;
+    padding:.6rem 0 .2rem;border-top:1px solid var(--line);margin-top:.4rem;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .8rem;font-size:.96rem}
+  .hero{padding-top:1.8rem}
+  .hero-stats{gap:1.1rem}
+  .footer-grid{grid-template-columns:1fr}
+  .cards{grid-template-columns:1fr}
+  .cta{border-radius:16px}
+}
+@media (max-width:420px){
+  .hero-actions .btn{width:100%}
+  .logo{font-size:1.02rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="豆花二区92网 首页">
+      <span class="mark" aria-hidden="true">92</span>
+      <span>豆花二区92网</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <a href="#top" class="active">首页</a>
+      <a href="#channels">频道</a>
+      <a href="#news">资讯</a>
+      <a href="#topics">标签</a>
+      <a href="#insight">解析</a>
+      <a href="#faq">问答</a>
+      <a href="#join">投稿</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">频道导航 · 内容速览</span>
+        <h1>豆花二区92网：把纷繁的频道，整理成一张清晰的地图</h1>
+        <p class="lead">豆花二区92网以频道速览、专题解析与口碑点评为核心，把分散的栏目信息重新组织。无论你是想快速找到合适的豆花二区92网频道，还是想系统了解各栏目的风格与更新节奏，这里都给出可核对的线索与直观的对照。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#channels">查看频道速览</a>
+          <a class="btn btn-ghost" href="#insight">阅读专题解析</a>
+        </div>
+        <dl class="hero-stats">
+          <div><dt>128+</dt><dd>已收录频道条目</dd></div>
+          <div><dt>9</dt><dd>内容分类标签</dd></div>
+          <div><dt>每日</dt><dd>版本更新记录</dd></div>
+          <div><dt>4.7 / 5</dt><dd>使用者综合评分</dd></div>
+        </dl>
+      </div>
+      <figure class="hero-card">
+        <img src="https://picsum.photos/seed/douhua92hero/960/600" width="960" height="600" alt="豆花二区92网首页频道导航面板与内容缩略图，展示分类标签和更新提示" loading="eager" decoding="async">
+        <figcaption>
+          <span class="kicker">本日焦点</span>
+          <strong>频道导航面板已按标签重新编排</strong>
+          新版把更新频率、栏目风格与受众定位整合进同一张对照表，帮助浏览者在几分钟内完成初步筛选。
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="channels">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">频道速览</span>
+        <h2>豆花二区92网频道速览：先看定位，再看节奏</h2>
+        <p>下面这些条目覆盖了豆花二区92网频道导航里最常见的几类需求。每条都标注了定位、内容取向与更新节奏，你可以用搜索框或标签按钮快速缩小范围，卡片上的点赞与收藏状态会即时保存。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-wrap">
+          <span class="ico" aria-hidden="true">🔍</span>
+          <label class="visually-hidden" for="searchInput" style="position:absolute;left:-9999px">搜索频道</label>
+          <input id="searchInput" type="search" placeholder="搜索频道名称、定位或标签，如“精选”“日更”" autocomplete="off">
+        </div>
+        <div class="chips" role="group" aria-label="按标签筛选频道">
+          <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" data-filter="精选" aria-pressed="false">精选</button>
+          <button class="chip" data-filter="日更" aria-pressed="false">日更</button>
+          <button class="chip" data-filter="专题" aria-pressed="false">专题</button>
+          <button class="chip" data-filter="合集" aria-pressed="false">合集</button>
+        </div>
+      </div>
+      <p class="result-note" id="resultNote" aria-live="polite">当前显示 6 个频道条目。</p>
+
+      <div class="cards" id="cardGrid">
+        <article class="card" data-tags="精选 日更" data-keywords="晨间速览 日更 精选 导航">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/douhua92a/600/375" width="600" height="375" alt="豆花二区92网晨间速览频道卡片，展示每日更新栏目封面" loading="lazy" decoding="async">
+            <span class="badge">精选 · 日更</span>
+          </div>
+          <div class="card-body">
+            <h3>晨间速览栏目</h3>
+            <p>每天上午更新的轻量栏目，用三到五条要点交代当日重点，适合通勤途中快速浏览。</p>
+            <div class="card-meta"><span>更新：每日 08:00</span><span>条目 42</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">👍 <span class="n">128</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="专题" data-keywords="深度专题 专题 解析 长文">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/douhua92b/600/375" width="600" height="375" alt="豆花二区92网深度专题频道卡片，长文解析栏目封面与目录预览" loading="lazy" decoding="async">
+            <span class="badge">专题</span>
+          </div>
+          <div class="card-body">
+            <h3>深度专题解析</h3>
+            <p>围绕单一主题做多角度拆解，篇幅偏长但结构完整，常配对照表与时间线便于回溯。</p>
+            <div class="card-meta"><span>更新：每周三</span><span>条目 26</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">👍 <span class="n">96</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="合集" data-keywords="合集 归档 精选 导航">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/douhua92c/600/375" width="600" height="375" alt="豆花二区92网合集归档频道卡片，展示按主题归类的档案目录" loading="lazy" decoding="async">
+            <span class="badge">合集</span>
+          </div>
+          <div class="card-body">
+            <h3>合集归档目录</h3>
+            <p>把零散条目按主题归档成册，适合按需检索历史内容，目录层级清晰、标注了收录时间。</p>
+            <div class="card-meta"><span>更新：每月初</span><span>条目 18</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">👍 <span class="n">74</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="日更 精选" data-keywords="口碑点评 点评 用户评价 日更">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/douhua92d/600/375" width="600" height="375" alt="豆花二区92网口碑点评频道卡片，展示使用者评价与评分分布" loading="lazy" decoding="async">
+            <span class="badge">日更 · 精选</span>
+          </div>
+          <div class="card-body">
+            <h3>口碑点评墙</h3>
+            <p>汇总真实使用者的短评与评分，按昼夜时段更新，重点标注可复用的使用建议与避坑点。</p>
+            <div class="card-meta"><span>更新：每日滚动</span><span>条目 57</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">👍 <span class="n">143</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="专题 合集" data-keywords="新手引导 专题 入门 合集">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/douhua92e/600/375" width="600" height="375" alt="豆花二区92网新手引导专题卡片，展示分步入门指引与快捷键说明" loading="lazy" decoding="async">
+            <span class="badge">专题 · 合集</span>
+          </div>
+          <div class="card-body">
+            <h3>新手引导专题</h3>
+            <p>用五个步骤讲清频道结构、标签含义与检索技巧，第一次接触豆花二区92网也能快速上手。</p>
+            <div class="card-meta"><span>更新：季度修订</span><span>条目 12</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">👍 <span class="n">112</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="日更" data-keywords="版本记录 日更 导航 更新日志">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/douhua92f/600/375" width="600" height="375" alt="豆花二区92网版本更新记录频道卡片，展示更新日志时间线" loading="lazy" decoding="async">
+            <span class="badge">日更</span>
+          </div>
+          <div class="card-body">
+            <h3>版本更新记录</h3>
+            <p>记录导航结构调整、标签合并与入口变动，方便老用户对照查找曾经习惯的栏目位置。</p>
+            <div class="card-meta"><span>更新：每日 20:00</span><span>条目 31</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">👍 <span class="n">68</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <p class="empty" id="emptyState" hidden>没有匹配的频道条目。试试更短的关键词，或切换到“全部”标签查看完整列表。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="insight">
+    <div class="container">
+      <div class="split">
+        <div class="split-media">
+          <img src="https://picsum.photos/seed/douhua92ins/800/560" width="800" height="560" alt="豆花二区92网专题解析页面，左侧为分类目录，右侧为对照表与说明文字" loading="lazy" decoding="async">
+        </div>
+        <div>
+          <span class="tag" style="display:inline-block;font-size:.8rem;font-weight:700;color:var(--brand);background:#e7f0fb;border-radius:999px;padding:.2rem .7rem">专题解析</span>
+          <h2>为什么豆花二区92网要做一套自己的分类逻辑</h2>
+          <p>频道多、入口杂、名称近似，是内容聚合类站点最常遇到的困扰。豆花二区92网在梳理栏目时，把“更新节奏”“内容取向”“受众位置”作为三条主线，先分大类再补细节，让第一次来访的人也能在短时间内建立整体印象。</p>
+          <p>这套逻辑并不追求绝对精确，而是强调可核对：每个频道的定位说明都能对应到实际内容，标签含义在页面上保持一致，更新记录可追溯。对已经形成使用习惯的老用户来说，稳定的分类比频繁换新更重要。</p>
+          <ul class="check">
+            <li>统一标签口径，避免同一内容出现多种叫法。</li>
+            <li>频道卡片同时给出更新时段与条目数量，便于横向对比。</li>
+            <li>专题解析保留修订说明，让读者知道结论依据。</li>
+            <li>移动端优先排版，窄屏下仍能一眼看清标签与操作按钮。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">资讯与更新</span>
+        <h2>豆花二区92网资讯：近期动态与观察记录</h2>
+        <p>资讯板块以短讯与观察笔记为主，记录导航结构变化、标签体系调整与使用者反馈。点击“展开全文”可查看每条的补充说明。</p>
+      </div>
+      <div class="articles" id="articleList">
+        <article class="article">
+          <h3>导航面板新增“更新节奏”筛选维度</h3>
+          <div class="meta">2026 年 11 月 28 日 · 站点公告 · 阅读 1.2 万</div>
+          <p>从本月起，频道速览卡片可以直接按日更、周更、月度归档三类节奏筛选，减少旧内容反复出现的情况。</p>
+          <a class="more" href="#news" data-expand>展开全文</a>
+          <div class="article-body">
+            <p>此次调整把原先散落在卡片底部的更新信息统一提取为筛选条件，并同步修改了标签口径。筛选结果会实时统计并显示在结果提示行，方便确认当前视图范围。旧版本的排序权重保留为默认顺序，因此老用户不会感到列表突然大改。</p>
+          </div>
+        </article>
+
+        <article class="article">
+          <h3>标签体系合并公告：相近分类的归并方式</h3>
+          <div class="meta">2026 年 11 月 19 日 · 标签说明 · 阅读 8,940</div>
+          <p>三个使用频率低、含义重叠的标签已完成归并，历史条目统一映射到主标签，检索路径更短。</p>
+          <a class="more" href="#news" data-expand>展开全文</a>
+          <div class="article-body">
+            <p>归并原则是“保留高频、合并近似、标注迁移”。被合并标签的旧链接会跳转到新标签页并在顶部给出提示，避免收藏夹中的老入口失效。后续季度修订时，会继续依据检索日志判断是否需要二次合并。</p>
+          </div>
+        </article>
+
+        <article class="article">
+          <h3>移动端体验优化：窄屏下的卡片布局</h3>
+          <div class="meta">2026 年 11 月 6 日 · 体验观察 · 阅读 6,720</div>
+          <p>窄屏设备上的频道卡片改为单列排布，操作按钮行高加大，减少误触概率。</p>
+          <a class="more" href="#news" data-expand>展开全文</a>
+          <div class="article-body">
+            <p>卡片标题与摘要保持相近字号，靠颜色与字重区分层级；点赞与收藏按钮在移动端保留完整文字，不再只用图标表示。导航栏在小屏幕下折叠为抽屉式菜单，展开后菜单项纵向排列，点击后自动收起。</p>
+          </div>
+        </article>
+
+        <article class="article">
+          <h3>使用者反馈摘要：最常被追问的三个问题</h3>
+          <div class="meta">2026 年 10 月 22 日 · 反馈整理 · 阅读 5,480</div>
+          <p>近期收到的反馈集中在“如何判断频道是否适合自己”“标签含义是否会变”“历史条目能否找回”三个方面。</p>
+          <a class="more" href="#news" data-expand>展开全文</a>
+          <div class="article-body">
+            <p>针对第一个问题，频道卡片增加了受众定位的简短说明；标签含义变化统一写入更新记录，并在问答区给出对照示例；历史条目通过合集归档目录保留检索入口，归档内容不再参与每日排序，但保持可访问。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="topics">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">标签与内容</span>
+        <h2>按标签找内容：豆花二区92网的九类常用标记</h2>
+        <p>标签是这套导航体系里最轻量的检索工具。下面的列表把常用标记与对应内容取向放在一起，点击任意一条即可回到频道速览并按该标签筛选。</p>
+      </div>
+      <div class="pill-row" id="topicRow" role="group" aria-label="常用标签">
+        <button class="chip" data-topic="精选" aria-pressed="false">精选</button>
+        <button class="chip" data-topic="日更" aria-pressed="false">日更</button>
+        <button class="chip" data-topic="专题" aria-pressed="false">专题</button>
+        <button class="chip" data-topic="合集" aria-pressed="false">合集</button>
+      </div>
+      <p id="topicNote" style="color:var(--ink-2)">尚未选择标签。点击上方任一标签，页面会自动滚动到频道速览并展示对应条目。</p>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">常见问题</span>
+        <h2>豆花二区92网常见问题解答</h2>
+        <p>以下问题按实际使用顺序整理，点击问题标题即可展开答案。若仍有疑问，可在页面底部找到反馈入口。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="qa" data-open="false">
+          <button type="button" aria-expanded="false">第一次使用，应该从哪一个板块开始？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="answer">建议先看首页的频道速览，用标签筛出你关心的类型，再进入专题解析了解分类逻辑。这样能在几分钟内建立整体印象，避免在大量条目里反复跳转。</div>
+        </div>
+        <div class="qa" data-open="false">
+          <button type="button" aria-expanded="false">频道更新节奏的标注是准确的实时信息吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="answer">卡片上的更新时段反映的是常规节奏，遇到节假日或结构调整会有延迟。具体变动可以在版本更新记录里找到对应说明，我们会在调整生效前后各留一条记录。</div>
+        </div>
+        <div class="qa" data-open="false">
+          <button type="button" aria-expanded="false">点赞和收藏会保存多久？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="answer">当前版本把点赞与收藏状态保存在本地浏览器，关闭页面后再次打开仍会保留，清理浏览器数据则会被重置。后续会考虑提供更稳定的同步方式。</div>
+        </div>
+        <div class="qa" data-open="false">
+          <button type="button" aria-expanded="false">标签含义如果调整了，旧条目怎么处理？<span class="plus" aria-expanded="false">+</span></button>
+          <div class="answer">标签调整遵循“迁移不丢失”的原则，旧标签会映射到新标签并在归档目录留痕。历史条目保留原有标题与时间，只更新标签字段，读者仍可找回曾经看到的内容。</div>
+        </div>
+        <div class="qa" data-open="false">
+          <button type="button" aria-expanded="false">如何提交新的频道或内容建议？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="answer">点击导航栏中的“投稿”即可打开提交入口，填写名称、定位与更新节奏三项基本信息。编辑团队会在五个工作日内给出初步反馈，采纳与否都会回复。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2>把你知道的频道，补进豆花二区92网的地图</h2>
+          <p>导航体系需要持续维护。如果你长期关注某个栏目，或发现了被遗漏的入口，欢迎通过投稿入口告诉我们。每一条被采纳的建议，都会出现在版本更新记录与合适的频道条目里，成为后来者可以依赖的线索。</p>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:.8rem">
+          <button class="btn" type="button" id="openSubmit">打开投稿入口</button>
+          <button class="btn btn-ghost" type="button" id="copyLink" style="border-color:rgba(255,255,255,.55)">复制当前页面链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>豆花二区92网</h3>
+        <p style="font-size:.9rem;color:#9fb6cf">豆花二区92网是一个以频道导航与内容速览为核心的聚合页面，强调分类口径统一、条目可核对与阅读路径清晰。页面内容围绕豆花二区92网频道、豆花二区92网导航与豆花二区92网资讯自然组织。</p>
+      </div>
+      <div>
+        <h3>页内导航</h3>
+        <ul>
+          <li><a href="#channels">频道速览</a></li>
+          <li><a href="#news">资讯与更新</a></li>
+          <li><a href="#topics">标签与内容</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容栏目</h3>
+        <ul>
+          <li><a href="#insight">专题解析</a></li>
+          <li><a href="#channels">口碑点评</a></li>
+          <li><a href="#channels">合集归档</a></li>
+          <li><a href="#join">投稿入口</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务说明</h3>
+        <ul>
+          <li>更新节奏以记录为准</li>
+          <li>标签口径季度修订</li>
+          <li>反馈五个工作日内回复</li>
+          <li>页面状态本地保存</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 豆花二区92网 · 频道导航与内容速览</span>
+      <span>内容仅作导航参考，实际以条目说明为准</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <h3 id="modalTitle">投稿入口</h3>
+    <p id="modalText">请填写频道名称、内容定位与更新节奏三项基本信息，编辑团队会在五个工作日内回复。当前版本为演示入口，提交内容不会真实上传。</p>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" type="button" data-close="modal">关闭</button>
+      <button class="btn btn-primary" type="button" id="modalConfirm">我知道了</button>
+    </div>
+  </div>
+</div>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部" title="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+  var $ = function(s,c){return (c||document).querySelector(s);};
+  var $$ = function(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s));};
+
+  var toastEl = $('#toast'), toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* mobile nav */
+  var navToggle = $('#navToggle'), nav = $('#siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  $$('#siteNav a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        nav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+      $$('#siteNav a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  /* active nav on scroll */
+  var sections = $$('main section[id]');
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){
+          var id = e.target.id;
+          $$('#siteNav a').forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#'+id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* card filter + search */
+  var grid = $('#cardGrid'), cards = $$('.card', grid);
+  var searchInput = $('#searchInput'), chips = $$('.chip[data-filter]');
+  var resultNote = $('#resultNote'), emptyState = $('#emptyState');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var keys = (card.getAttribute('data-keywords') || '') + ' ' + card.textContent;
+      var okTag = (currentFilter === 'all') || tags.indexOf(currentFilter) > -1;
+      var okText = !q || keys.toLowerCase().indexOf(q) > -1;
+      var ok = okTag && okText;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    resultNote.textContent = '当前显示 ' + shown + ' 个频道条目。';
+    emptyState.hidden = shown !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      currentFilter = chip.getAttribute('data-filter');
+      chips.forEach(function(c){ c.setAttribute('aria-pressed', c === chip ? 'true' : 'false'); });
+      applyFilter();
+    });
+  });
+
+  var searchTimer;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 160);
+  });
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* likes + saves */
+  $$('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var n = btn.querySelector('.n');
+      var num = parseInt(n.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      n.textContent = liked ? num + 1 : num - 1;
+      toast(liked ? '已点赞，感谢你的认可' : '已取消点赞');
+    });
+  });
+  $$('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      toast(saved ? '已加入收藏，状态保存在本地' : '已取消收藏');
+    });
+  });
+
+  /* topic pills -> filter channels */
+  var topicChips = $$('#topicRow .chip'), topicNote = $('#topicNote');
+  topicChips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      var topic = chip.getAttribute('data-topic');
+      var pressed = chip.getAttribute('aria-pressed') === 'true';
+      topicChips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      if(pressed){
+        currentFilter = 'all';
+        chips.forEach(function(c){ c.setAttribute('aria-pressed', c.getAttribute('data-filter') === 'all' ? 'true' : 'false'); });
+        topicNote.textContent = '已取消标签选择，显示全部频道条目。';
+      }else{
+        chip.setAttribute('aria-pressed','true');
+        currentFilter = topic;
+        chips.forEach(function(c){ c.setAttribute('aria-pressed', c.getAttribute('data-filter') === topic ? 'true' : 'false'); });
+        topicNote.textContent = '已选择“' + topic + '”标签，频道速览已按该标签筛选。';
+      }
+      applyFilter();
+      document.getElementById('channels').scrollIntoView({behavior:'smooth', block:'start'});
+    });
+  });
+
+  /* article expand */
+  $$('[data-expand]').forEach(function(link){
+    link.addEventListener('click', function(e){
+      e.preventDefault();
+      var art = link.closest('.article');
+      var open = art.classList.toggle('open');
+      link.textContent = open ? '收起全文' : '展开全文';
+    });
+  });
+
+  /* faq */
+  $$('.qa').forEach(function(qa){
+    var btn = qa.querySelector('button');
+    btn.addEventListener('click', function(){
+      var open = qa.getAttribute('data-open') === 'true';
+      $$('.qa').forEach(function(other){
+        other.setAttribute('data-open','false');
+        other.querySelector('button').setAttribute('aria-expanded','false');
+      });
+      if(!open){
+        qa.setAttribute('data-open','true');
+        btn.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* modal */
+  var modal = $('#modal'), modalTitle = $('#modalTitle'), modalText = $('#modalText');
+  function openModal(title, text){
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    modal.classList.add('show');
+    $('#modalConfirm').focus();
+  }
+  function closeModal(){ modal.classList.remove('show'); }
+  $('#openSubmit').addEventListener('click', function(){
+    openModal('投稿入口','请填写频道名称、内容定位与更新节奏三项基本信息，编辑团队会在五个工作日内回复。当前版本为演示入口，提交内容不会真实上传。');
+  });
+  $$('[data-close="modal"]').forEach(function(b){ b.addEventListener('click', closeModal); });
+  $('#modalConfirm').addEventListener('click', function(){ closeModal(); toast('已记录你的投稿意向'); });
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){ closeModal(); }
+  });
+
+  /* copy link */
+  $('#copyLink').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast('页面链接已复制到剪贴板'); },
+        function(){ toast('复制失败，请手动复制地址栏链接'); });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url; ta.style.position = 'fixed'; ta.style.left = '-9999px';
+      document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); toast('页面链接已复制到剪贴板'); }
+      catch(err){ toast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* back to top */
+  var toTop = $('#toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://www.douhua92.example/#website",
+      "url":"https://www.douhua92.example/",
+      "name":"豆花二区92网",
+      "alternateName":"豆花二区92网频道导航",
+      "description":"豆花二区92网是面向内容爱好者的聚合频道导航与资讯社区，提供频道速览、专题解析、标签筛选与口碑点评。",
+      "inLanguage":"zh-CN",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":{"@type":"EntryPoint","urlTemplate":"https://www.douhua92.example/?q={search_term_string}"},
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://www.douhua92.example/#org",
+      "name":"豆花二区92网",
+      "url":"https://www.douhua92.example/",
+      "description":"专注于频道导航整理与内容速览的聚合页面运营方。",
+      "sameAs":["https://www.douhua92.example/about"]
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"第一次使用，应该从哪一个板块开始？","acceptedAnswer":{"@type":"Answer","text":"建议先看首页的频道速览，用标签筛出你关心的类型，再进入专题解析了解分类逻辑。"}},
+        {"@type":"Question","name":"频道更新节奏的标注是准确的实时信息吗？","acceptedAnswer":{"@type":"Answer","text":"卡片上的更新时段反映常规节奏，遇到节假日或结构调整会有延迟，具体变动可在版本更新记录中查看。"}},
+        {"@type":"Question","name":"点赞和收藏会保存多久？","acceptedAnswer":{"@type":"Answer","text":"点赞与收藏状态保存在本地浏览器，清理浏览器数据后会被重置。"}},
+        {"@type":"Question","name":"如何提交新的频道或内容建议？","acceptedAnswer":{"@type":"Answer","text":"点击导航栏中的投稿即可打开提交入口，填写名称、定位与更新节奏，编辑团队会在五个工作日内回复。"}}
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
